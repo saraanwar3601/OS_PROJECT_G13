@@ -1,11 +1,11 @@
 """
 /****************************************************************
  Class MovementPage  (UI for MovementModule - "Rise & Active")
- Implemented by: <Member 3 Name> (<Matric 3>)
+ Implemented by: NUR NASIRA BINTI NASER (105685)
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_workout, modify_workout, delete_workout,
                  find_workout(int|str), log_break, suggest_break(int|str),
-                 suggest_workout, total_points
+                 suggest_workout, total_points, calculate_score, show_menu, save_to_json.
  AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
