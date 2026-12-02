@@ -1,0 +1,18 @@
+{
+  "accounts": {
+    "saby": {
+      "username": "saby",
+      "full_name": "Saby",
+      "password_hash": "f53f2b73678b9b30930736de6cf53e42a51b88671b46f1e01893ea757c8c9bcf",
+      "salt": "11767357cfe42a21",
+      "created_at": "2026-12-02 13:14"
+    },
+    "demo": {
+      "username": "demo",
+      "full_name": "Demo Student",
+      "password_hash": "143185069f160613e78ecbe53a5ddb570ea1e7b81062268d8b7cbfb5512e960b",
+      "salt": "5ed88b98a18e9364",
+      "created_at": "2026-12-02 13:14"
+    }
+  }
+}

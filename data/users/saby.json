@@ -1,0 +1,362 @@
+{
+  "food": {
+    "meals": [
+      {
+        "meal_id": 1,
+        "food_name": "Overnight oats",
+        "time": "08:00",
+        "day": "2026-11-26",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 2,
+        "food_name": "Chicken rice + veg",
+        "time": "13:00",
+        "day": "2026-11-26",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 3,
+        "food_name": "Grilled fish + rice",
+        "time": "19:30",
+        "day": "2026-11-26",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 4,
+        "food_name": "Nasi lemak",
+        "time": "08:30",
+        "day": "2026-11-27",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 5,
+        "food_name": "Instant noodles",
+        "time": "20:00",
+        "day": "2026-11-27",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 6,
+        "food_name": "Bubble tea",
+        "time": "15:30",
+        "day": "2026-11-27",
+        "type": "Sugar Drink"
+      },
+      {
+        "meal_id": 7,
+        "food_name": "Chicken rice + veg",
+        "time": "13:00",
+        "day": "2026-11-28",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 8,
+        "food_name": "Grilled fish + rice",
+        "time": "19:30",
+        "day": "2026-11-28",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 9,
+        "food_name": "Overnight oats",
+        "time": "08:00",
+        "day": "2026-11-28",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 10,
+        "food_name": "Instant noodles",
+        "time": "20:00",
+        "day": "2026-11-29",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 11,
+        "food_name": "Bubble tea",
+        "time": "15:30",
+        "day": "2026-11-29",
+        "type": "Sugar Drink"
+      },
+      {
+        "meal_id": 12,
+        "food_name": "Nasi lemak",
+        "time": "08:30",
+        "day": "2026-11-29",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 13,
+        "food_name": "Grilled fish + rice",
+        "time": "19:30",
+        "day": "2026-11-30",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 14,
+        "food_name": "Overnight oats",
+        "time": "08:00",
+        "day": "2026-11-30",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 15,
+        "food_name": "Chicken rice + veg",
+        "time": "13:00",
+        "day": "2026-11-30",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 16,
+        "food_name": "Bubble tea",
+        "time": "15:30",
+        "day": "2026-12-01",
+        "type": "Sugar Drink"
+      },
+      {
+        "meal_id": 17,
+        "food_name": "Nasi lemak",
+        "time": "08:30",
+        "day": "2026-12-01",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 18,
+        "food_name": "Instant noodles",
+        "time": "20:00",
+        "day": "2026-12-01",
+        "type": "Ultra-Processed"
+      },
+      {
+        "meal_id": 19,
+        "food_name": "Overnight oats",
+        "time": "08:00",
+        "day": "2026-12-02",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 20,
+        "food_name": "Chicken rice + veg",
+        "time": "13:00",
+        "day": "2026-12-02",
+        "type": "Whole Food"
+      },
+      {
+        "meal_id": 21,
+        "food_name": "Grilled fish + rice",
+        "time": "19:30",
+        "day": "2026-12-02",
+        "type": "Whole Food"
+      }
+    ],
+    "water": {
+      "2026-11-26": 5,
+      "2026-11-27": 3,
+      "2026-11-28": 4,
+      "2026-11-29": 5,
+      "2026-11-30": 7,
+      "2026-12-01": 5,
+      "2026-12-02": 5
+    }
+  },
+  "shared": {
+    "food_score": 92.5,
+    "sleep_quality": 3.0,
+    "sleep_hours": 6.34,
+    "movement_points": 80.0,
+    "social_energy": 3,
+    "vitality_score": 81
+  },
+  "sleep": {
+    "logs": [
+      {
+        "log_id": 1,
+        "day": "2026-11-26",
+        "bed_time": "23:00",
+        "wake_time": "07:00",
+        "quality": 2,
+        "screen_free_min": 0,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 2,
+        "day": "2026-11-26",
+        "bed_time": "14:00",
+        "wake_time": "14:40",
+        "quality": 4,
+        "screen_free_min": 0,
+        "type": "Nap"
+      },
+      {
+        "log_id": 3,
+        "day": "2026-11-27",
+        "bed_time": "23:00",
+        "wake_time": "07:00",
+        "quality": 5,
+        "screen_free_min": 0,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 4,
+        "day": "2026-11-28",
+        "bed_time": "00:30",
+        "wake_time": "07:30",
+        "quality": 2,
+        "screen_free_min": 45,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 5,
+        "day": "2026-11-29",
+        "bed_time": "23:30",
+        "wake_time": "06:30",
+        "quality": 2,
+        "screen_free_min": 30,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 6,
+        "day": "2026-11-29",
+        "bed_time": "14:00",
+        "wake_time": "14:40",
+        "quality": 4,
+        "screen_free_min": 0,
+        "type": "Nap"
+      },
+      {
+        "log_id": 7,
+        "day": "2026-11-30",
+        "bed_time": "00:30",
+        "wake_time": "06:30",
+        "quality": 2,
+        "screen_free_min": 15,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 8,
+        "day": "2026-12-01",
+        "bed_time": "23:30",
+        "wake_time": "06:30",
+        "quality": 3,
+        "screen_free_min": 15,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 9,
+        "day": "2026-12-02",
+        "bed_time": "00:30",
+        "wake_time": "06:30",
+        "quality": 2,
+        "screen_free_min": 45,
+        "type": "Night sleep"
+      },
+      {
+        "log_id": 10,
+        "day": "2026-12-02",
+        "bed_time": "14:00",
+        "wake_time": "14:40",
+        "quality": 4,
+        "screen_free_min": 0,
+        "type": "Nap"
+      }
+    ],
+    "settings": {
+      "target_hours": 8,
+      "target_bed": "23:00",
+      "buffer_min": 30
+    }
+  },
+  "movement": {
+    "workouts": [
+      {
+        "workout_id": 1,
+        "day": "2026-11-26",
+        "workout_type": "Badminton",
+        "minutes": 15,
+        "steps": 7156,
+        "level": "Low"
+      },
+      {
+        "workout_id": 2,
+        "day": "2026-11-27",
+        "workout_type": "Walking",
+        "minutes": 45,
+        "steps": 3484,
+        "level": "Low"
+      },
+      {
+        "workout_id": 3,
+        "day": "2026-11-28",
+        "workout_type": "Jogging",
+        "minutes": 15,
+        "steps": 7560,
+        "level": "Low"
+      },
+      {
+        "workout_id": 4,
+        "day": "2026-11-29",
+        "workout_type": "Walking",
+        "minutes": 20,
+        "steps": 6050,
+        "level": "Low"
+      },
+      {
+        "workout_id": 5,
+        "day": "2026-11-30",
+        "workout_type": "Gym / Strength",
+        "minutes": 30,
+        "steps": 6814,
+        "level": "High"
+      },
+      {
+        "workout_id": 6,
+        "day": "2026-12-01",
+        "workout_type": "Badminton",
+        "minutes": 45,
+        "steps": 5813,
+        "level": "Low"
+      },
+      {
+        "workout_id": 7,
+        "day": "2026-12-02",
+        "workout_type": "Badminton",
+        "minutes": 20,
+        "steps": 7005,
+        "level": "Low"
+      }
+    ],
+    "breaks_by_day": {
+      "2026-11-26": 2,
+      "2026-11-27": 1,
+      "2026-11-28": 2,
+      "2026-11-29": 1,
+      "2026-11-30": 4,
+      "2026-12-01": 4,
+      "2026-12-02": 4
+    }
+  },
+  "social": {
+    "friends": [
+      {
+        "name": "Aina",
+        "interval_days": 7,
+        "last_contact": "2026-11-30"
+      },
+      {
+        "name": "Hafiz",
+        "interval_days": 14,
+        "last_contact": "2026-12-01"
+      },
+      {
+        "name": "Mei Ling",
+        "interval_days": 3,
+        "last_contact": "2026-11-21"
+      }
+    ],
+    "check_in": {
+      "mood": "Normal",
+      "energy": 3,
+      "day": "2026-12-02"
+    }
+  }
+}
