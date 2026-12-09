@@ -6,7 +6,7 @@
            user's Dashboard (4 modules + their JSONDatabase). Pages ask
            the app to show_page(name); they never create each other,
            which keeps the pages loosely coupled.
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 ****************************************************************/
 """
 import tkinter as tk
