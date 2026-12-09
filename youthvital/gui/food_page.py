@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class FoodPage  (UI for FoodModule - "Fuel & Nourish")
- Implemented by: <Member 1 Name> (<Matric 1>)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_meal, modify_meal, delete_meal, find_meal(int|str),
                  log_water, predict_crash, recommend(str)
