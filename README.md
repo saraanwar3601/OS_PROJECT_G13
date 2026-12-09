@@ -1,6 +1,6 @@
 # YouthVital 💜
 **The Holistic Youth Health & Balanced Lifestyle Optimizer**
-TMN2223 Object-Oriented Software Development - Group Project (UNIMAS FCSIT)
+TMN2223 Object-Oriented Software Development 
 
 A Python + Tkinter desktop app, built exactly from our group's class diagram:
 `Dashboard`, `JSONDatabase`, abstract `HealthModule` → `FoodModule`, `SleepModule`, `MovementModule`, `SocialModule`,
@@ -57,4 +57,3 @@ git remote add origin https://github.com/<your-username>/YouthVital.git
 git push -u origin main
 ```
 
-AI usage: generated with Claude (Anthropic) from our prompt and class diagram; reviewed and tested by the group.
