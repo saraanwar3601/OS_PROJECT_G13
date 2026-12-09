@@ -10,8 +10,8 @@ them on each module page.
 MEMBERS = {
     "food": ("Sabrynna Lintau Anak Hendry", "112212"),
     "sleep": ("<Member 2 Name>", "<Matric 2>"),
-    "movement": ("<Member 3 Name>", "<Matric 3>"),
-    "social": ("<Nur Sara Aisyah Binti Anwar Hanafi>", "<108409>"),
+    "movement": ("Nur Nasira Binti Naser", "105685"),
+    "social": ("Nur Sara Aisyah Binti Anwar Hanafi", "<108409>"),
 }
 
 DATA_FOLDER_NAME = "data"
