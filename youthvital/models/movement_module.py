@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class MovementModule  ("Rise & Active" - SRS Module 3)
- Implemented by: <Member 3 Name> (<Matric 3>)
+ Implemented by: Nur Nasira binti Naser (105685)
  Superclass    : HealthModule (INHERITANCE)
  Class diagram : -workouts: Workout[]  -breaks_by_day: dict
                  +add_workout() +modify_workout() +delete_workout()
@@ -82,6 +82,7 @@ class MovementModule(HealthModule):
 
     @add_workout.register(Workout)
     def _(self, workout):
+        check_day(workout.day)                                   # (fix 3) reject invalid dates
         if self.find_workout(workout.workout_id) is not None:
             raise ValueError(f"Workout ID {workout.workout_id} already exists.")
         self.__workouts.append(workout)
@@ -92,7 +93,7 @@ class MovementModule(HealthModule):
     @add_workout.register(dict)
     def _(self, data):
         workout = Workout.create(data.get("level"), self._next_id(self.__workouts, "workout_id"),
-                                 data.get("day") or today_str(), data.get("workout_type"),
+                                 check_day(data.get("day")), data.get("workout_type"),   # (fix 3)
                                  data.get("minutes", 0), data.get("steps", 0))
         trace(self, "add_workout", "(dict)")
         return self.add_workout(workout)
@@ -102,6 +103,7 @@ class MovementModule(HealthModule):
         if old is None:
             raise KeyError(f"Workout #{workout_id} was not found.")
         merged = dict(old.to_dict(), **data)
+        merged["day"] = check_day(merged["day"])                 # (fix 3) reject invalid dates
         new = Workout.create(merged["level"], old.workout_id, merged["day"], merged["workout_type"],
                              merged["minutes"], merged["steps"])
         self.__workouts[self.__workouts.index(old)] = new
@@ -145,31 +147,61 @@ class MovementModule(HealthModule):
     def suggest_break(self, option):
         raise TypeError("suggest_break() accepts int minutes or str category.")
 
+    # (fix 1) break type now follows the energy level read from Sleep + Food
+    BREAKS_FOR_ENERGY = {
+        "Low": ["Desk stretch"],
+        "Medium": ["Desk stretch", "Strength"],
+        "High": ["Strength", "Cardio"],
+    }
+
     @suggest_break.register(int)
     def _(self, option):
         minutes = max(3, min(option, 5))
-        category = random.choice(list(self.BREAKS))
-        trace(self, "suggest_break", f"(int) {minutes} min")
-        return f"{minutes}-minute {category} break: {random.choice(self.BREAKS[category])}"
+        level, _, _ = self.__energy()
+        category = random.choice(self.BREAKS_FOR_ENERGY[level])
+        trace(self, "suggest_break", f"(int) {minutes} min, {level} energy -> {category}")
+        return (f"{minutes}-minute {category} break ({level.lower()} energy): "
+                f"{random.choice(self.BREAKS[category])}")
 
     @suggest_break.register(str)
     def _(self, option):
-        trace(self, "suggest_break", f"(str) {option}")
-        return f"{option} break: {random.choice(self.BREAKS.get(option, self.BREAKS['Desk stretch']))}"
+        # (fix 2) any capitalisation works; an unknown category is an error, not a silent fallback
+        category = next((c for c in self.BREAKS if c.lower() == option.strip().lower()), None)
+        if category is None:
+            raise ValueError(f"Unknown break category '{option}'. "
+                             f"Choose from: {', '.join(self.BREAKS)}.")
+        trace(self, "suggest_break", f"(str) {category}")
+        return f"{category} break: {random.choice(self.BREAKS[category])}"
 
     # ------------------------------------------------------------ FR-3.2 energy-adaptive workout
-    def suggest_workout(self):
+    def __energy(self):
+        """Energy level from the shared JSON: returns (level, sleep_quality, food_score)."""
         sleep_quality = self._database.read("shared", "sleep_quality")     # written by SleepModule
         food_score = self._database.read("shared", "food_score")           # written by FoodModule
         sq = sleep_quality if sleep_quality else 3
         fs = food_score if food_score is not None else 50
         if sq <= 2:
-            text = "Low energy: 15-minute restorative walk or gentle yoga (Low intensity)"
+            level = "Low"
         elif sq >= 4 and fs >= 60:
+            level = "High"
+        else:
+            level = "Medium"
+        return level, sq, fs
+
+    def suggest_workout(self):
+        level, sq, fs = self.__energy()
+        minutes_today = self.totals(today_str())[0]
+        if minutes_today >= self.MINUTES_TARGET:                 # (fix 4) target already met
+            text = (f"Target reached ({minutes_today}/{self.MINUTES_TARGET} min today): "
+                    f"10-minute cool-down stretch (Low intensity)")
+        elif level == "Low":
+            text = "Low energy: 15-minute restorative walk or gentle yoga (Low intensity)"
+        elif level == "High":
             text = "High energy: 30-minute cardio or strength session (High intensity)"
         else:
             text = "Medium energy: 20-minute brisk walk or light cycling"
-        trace(self, "suggest_workout", f"sleep={sleep_quality}, food={food_score} -> {text.split(':')[0]}")
+        text += f"  [sleep {sq:g}/5, food {fs:g}/100]"           # (fix 4) show why
+        trace(self, "suggest_workout", f"sleep={sq}, food={fs} -> {text.split(':')[0]}")
         return text
 
     # ------------------------------------------------------------ overridden
