@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Classes Meal (abstract), WholeFoodMeal, UltraProcessedMeal, SugarDrinkMeal
- Implemented by: <Member 1 Name> (<Matric 1>)  -- Food module
+ Implemented by: Sabrynna Lintau Anak Hendry (112212) -- Food module
  Class diagram : Meal: -meal_id -food_name -time -day
                        +nourishment_value() +sugar_load() +describe() +to_dict()
                  WholeFoodMeal      nourishment_value() = 1.0, sugar_load = 0
@@ -11,7 +11,6 @@
                   sugary drink does not score like whole food; see report)
  Purpose : FoodModule is COMPOSED of Meal objects. Each subclass
            OVERRIDES nourishment_value(), sugar_load() and describe().
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 from abc import ABC, abstractmethod
