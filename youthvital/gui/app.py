@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class YouthVitalApp  (main window / page controller)
- Implemented by: All members (integration)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Purpose : Opens the accounts JSONDatabase, and after login builds the
            user's Dashboard (4 modules + their JSONDatabase). Pages ask
            the app to show_page(name); they never create each other,
