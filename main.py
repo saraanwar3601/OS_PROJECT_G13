@@ -77,6 +77,17 @@ def run_console():
     print("\n--- SleepModule ---")
    
     print("\n--- MovementModule ---")
+    w = move.add_workout(HighIntensityWorkout(9100, today, "Console HIIT", 20, 2500))   # add_workout(Workout)
+    move.add_workout({"workout_id": 9101, "workout_type": "Console yoga", "minutes": 15})  # add_workout(dict)
+    move.modify_workout(w.workout_id, {"intensity": "Low", "workout_type": "Console stretch"})
+    print("find_workout(int):", move.find_workout(9100).describe())
+    print("find_workout(str):", [x.workout_type for x in move.find_workout("console")])
+    print("suggest_workout():", move.suggest_workout()[:2])
+    print("suggest_break(75):", move.suggest_break(75))
+    print("suggest_break('Cardio'):", move.suggest_break("Cardio"))
+    print("total_points():", move.total_points(), "| calculate_score():", move.calculate_score())
+    move.delete_workout(9100)
+    move.delete_workout(9101))
     
     print("\n--- SocialModule ---")
    
