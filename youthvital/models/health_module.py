@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class HealthModule  (ABSTRACT superclass of the 4 modules)
- Implemented by: All members (shared)
+ Implemented by: All members
  Class diagram : #key: str, #name: str, #score: float (0-100),
                  #developer, #matric
                  +calculate_score() +show_menu() +save_to_json() +describe()
@@ -9,7 +9,6 @@
            methods are overridden by FoodModule, SleepModule,
            MovementModule and SocialModule (POLYMORPHISM). The
            Dashboard only uses this interface.
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 from abc import ABC, abstractmethod
