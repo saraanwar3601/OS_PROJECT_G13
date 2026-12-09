@@ -11,7 +11,7 @@ MEMBERS = {
     "food": ("Sabrynna Lintau Anak Hendry", "112212"),
     "sleep": ("<Member 2 Name>", "<Matric 2>"),
     "movement": ("<Member 3 Name>", "<Matric 3>"),
-    "social": ("<Member 4 Name>", "<Matric 4>"),
+    "social": ("<Nur Sara Aisyah Binti Anwar Hanafi>", "<108409>"),
 }
 
 DATA_FOLDER_NAME = "data"
