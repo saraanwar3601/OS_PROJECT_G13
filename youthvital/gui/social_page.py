@@ -6,7 +6,6 @@
  Calls         : check_in(str), add_friend(str), modify_friend,
                  delete_friend, find_friend(int|str), mark_contacted,
                  overdue_friends, suggest_outing, get_icebreaker
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
