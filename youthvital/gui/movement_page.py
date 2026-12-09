@@ -6,7 +6,6 @@
  Calls         : add_workout, modify_workout, delete_workout,
                  find_workout(int|str), log_break, suggest_break(int|str),
                  suggest_workout, total_points, calculate_score, show_menu, save_to_json.
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
