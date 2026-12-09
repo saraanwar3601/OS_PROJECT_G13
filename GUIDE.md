@@ -1,4 +1,4 @@
-# How YouthVital works - step by step (to explain to your group)
+# How YouthVital works
 
 ## Step 1 - Map our class diagram to files
 | Class diagram | File |
