@@ -5,7 +5,6 @@
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_log, modify_log, delete_log, find_log(int|str),
                  calc_sleep_debt, wind_down(int|str), set_targets
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
