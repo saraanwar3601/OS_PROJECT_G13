@@ -5,7 +5,7 @@
  Purpose : Common look and helpers for all pages. Each page MUST
            override build() and may override refresh()
            (inheritance + polymorphism in the user interface).
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 ****************************************************************/
 """
 import tkinter as tk
