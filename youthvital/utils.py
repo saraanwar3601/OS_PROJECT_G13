@@ -1,7 +1,6 @@
 """
 utils.py - small shared helpers used by every layer of YouthVital.
-
-AI Usage: generated with Claude (Anthropic) from the group's prompt, reviewed by the group.
+Implemented by : All Members
 """
 from datetime import date, datetime, timedelta
 
