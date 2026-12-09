@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class JSONDatabase
- Implemented by: All members (shared)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Class diagram : -file_path: str, -data: dict
                  +read(module, key) +write(module, key, value)
                  +load() +save()
@@ -10,7 +10,6 @@
            are kept in data/accounts.json. Each module reads and writes
            only through read()/write() - the HealthModule -> JSONDatabase
            dependency in the class diagram.
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import copy
