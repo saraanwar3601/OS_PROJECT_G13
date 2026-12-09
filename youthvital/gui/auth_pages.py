@@ -6,7 +6,7 @@
            character, or a wrong username/password all show the
            "Wrong user input" warning. SignUpPage lets an unlimited
            number of users register (UserAccount.register).
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 ****************************************************************/
 """
 import tkinter as tk
