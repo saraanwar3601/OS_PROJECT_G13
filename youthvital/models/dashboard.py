@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class Dashboard
- Implemented by: All members (integration)
+ Implemented by: All members 
  Class diagram : -modules: HealthModule[]  -database: JSONDatabase
                  +show_dashboard() +vitality_score() +weakest_module()
  Aggregation   : Dashboard <>-- HealthModule (4 modules)
@@ -10,7 +10,6 @@
            It only calls the HealthModule interface (calculate_score,
            describe) - it never needs to know which subclass it is
            talking to (POLYMORPHISM + low coupling).
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 from youthvital.utils import trace
