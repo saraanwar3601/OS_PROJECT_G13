@@ -295,7 +295,8 @@ class AlertDialog(tk.Toplevel):
         self.protocol("WM_DELETE_WINDOW", self._no)
         self.update_idletasks()
         top = parent.winfo_toplevel()
-        w, h = 360, self.winfo_reqheight()
+        w = 360
+        h = card.inner.winfo_reqheight() + 2 * 20 + 2 * 14
         x = top.winfo_rootx() + (top.winfo_width() - w) // 2
         y = top.winfo_rooty() + (top.winfo_height() - h) // 3
         self.geometry(f"{w}x{h}+{max(x, 0)}+{max(y, 0)}")
