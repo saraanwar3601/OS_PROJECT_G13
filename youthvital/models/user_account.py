@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class UserAccount   (ADDED - the group's diagram has no login class)
- Implemented by: All members (shared)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Purpose : Sign up (unlimited users) and log in. Passwords are stored
            as SHA-256 hashes with a random salt, never in plain text.
            Accounts are stored in data/accounts.json through
