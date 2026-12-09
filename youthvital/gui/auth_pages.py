@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Classes LoginPage, SignUpPage  (BasePage subclasses)
- Implemented by: All members (shared UI)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Purpose : First screen. Empty fields, a username with a wrong initial
            character, or a wrong username/password all show the
            "Wrong user input" warning. SignUpPage lets an unlimited
