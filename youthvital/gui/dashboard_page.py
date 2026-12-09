@@ -7,7 +7,7 @@
            weakest_module() tip. Clicking a card opens that module.
            The page only uses the HealthModule interface - it never
            needs to know which subclass a module is (polymorphism).
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 ****************************************************************/
 """
 import tkinter as tk
