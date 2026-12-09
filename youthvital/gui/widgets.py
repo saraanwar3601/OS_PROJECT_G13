@@ -5,7 +5,7 @@ progress rings, scrollable page, styled pop-up dialogs, small icons).
 Every page re-uses these, so the whole app looks the same
 (UI consistency rule) and no page repeats drawing code (cohesion).
 
-AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 """
 import tkinter as tk
 from tkinter import ttk
