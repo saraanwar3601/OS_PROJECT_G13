@@ -5,7 +5,6 @@
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_meal, modify_meal, delete_meal, find_meal(int|str),
                  log_water, predict_crash, recommend(str)
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
