@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class FoodModule  ("Fuel & Nourish" - SRS Module 1)
- Implemented by: <Member 1 Name> (<Matric 1>)
+ Implemented by: Sabrynna Lintau Anak Hendry (112212)
  Superclass    : HealthModule (INHERITANCE)
  Class diagram : -meals: Meal[]  -water: dict  -recommender  -predictor
                  +add_meal() +modify_meal() +delete_meal()
@@ -11,7 +11,6 @@
  Composition   : FoodModule 1 <>-- 0..* Meal
  Overloaded    : add_meal(Meal | dict), find_meal(int | str), recommend(int | str)
  Overridden    : calculate_score, show_menu, save_to_json, describe
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 from functools import singledispatchmethod
