@@ -1,7 +1,7 @@
 """
 theme.py - colours and fonts shared by every page (one place = consistent UI).
 
-AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+
 """
 import tkinter.font as tkfont
 
