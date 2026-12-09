@@ -14,7 +14,6 @@
              5. Tools card  - module-specific SRS features
            Subclasses override the abstract hooks below
            (template-method pattern + polymorphism).
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
