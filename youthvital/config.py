@@ -8,7 +8,7 @@ them on each module page.
 """
 
 MEMBERS = {
-    "food": ("<Member 1 Name>", "<Matric 1>"),
+    "food": ("Sabrynna Lintau Anak Hendry", "112212"),
     "sleep": ("<Member 2 Name>", "<Matric 2>"),
     "movement": ("<Member 3 Name>", "<Matric 3>"),
     "social": ("<Member 4 Name>", "<Matric 4>"),
