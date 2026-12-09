@@ -1,11 +1,13 @@
 """
 /****************************************************************
  Class SocialPage  (UI for SocialModule - "Bond & Connect")
- Implemented by: <Member 4 Name> (<Matric 4>)
+ Implemented by: NUR SARA AISYAH (108409)
  Superclass    : ModulePage (overrides all abstract hooks + build_top)
  Calls         : check_in(str), add_friend(str), modify_friend,
-                 delete_friend, find_friend(int|str), mark_contacted,
-                 overdue_friends, suggest_outing, get_icebreaker
+                 delete_friend, find_friend(int friend id | str name),
+                 mark_contacted, overdue_friends, suggest_outing,
+                 get_icebreaker
+ AI Usage: Generated with Claude (Anthropic); reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
@@ -22,7 +24,7 @@ class SocialPage(ModulePage):
     SUBTITLE = "Social battery check-in and friendship pinger"
     FORM_TITLE = "Friendship pinger"
     RECORD = "Friend"
-    FIND_HINT = "name, or list number"
+    FIND_HINT = "name, or friend ID"
 
     # ---- mood check-in card (above the friend form)
     def build_top(self, body):
@@ -72,7 +74,7 @@ class SocialPage(ModulePage):
         self.set_values(name="", interval_days=7)
 
     def get_columns(self):
-        return [("no", "No.", 30), ("name", "Friend", 74), ("every", "Every", 54), ("last", "Last contact", 82),
+        return [("no", "ID", 30), ("name", "Friend", 74), ("every", "Every", 54), ("last", "Last contact", 82),
                 ("status", "Status", 128)]
 
     def all_records(self):
@@ -82,8 +84,7 @@ class SocialPage(ModulePage):
         return friend.name
 
     def record_row(self, friend):
-        no = self._module.friends.index(friend) + 1
-        return (no, friend.name, f"{friend.interval_days} days", friend.last_contact, friend.status_text())
+        return (friend.friend_id, friend.name, f"{friend.interval_days} days", friend.last_contact, friend.status_text())
 
     def record_tags(self, friend):
         return ("warn",) if friend.is_overdue() else ()
@@ -95,7 +96,7 @@ class SocialPage(ModulePage):
         return self._module.add_friend(data["name"], data["interval_days"])     # overloaded add_friend(str)
 
     def modify_record(self, rid, data):
-        return self._module.modify_friend(rid, data["interval_days"])
+        return self._module.modify_friend(rid, data["interval_days"], data["name"])   # name can be renamed too
 
     def delete_record(self, rid):
         return self._module.delete_friend(rid)
