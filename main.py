@@ -75,6 +75,20 @@ def run_console():
     food.delete_meal(9000)
 
     print("\n--- SleepModule ---")
+    nap = sleep.add_log(NapLog(9200), today, "14.00", "14.40", 4, 0)) # add_log(SleepLog)
+    night = sleep.add_log({"type": "Night sleep", "day": today, "bed_time": "23,00",
+                           "wake_time": "06.30", "quality": 4, "screen_free_min": 45}) # add_log(dict)
+    sleep.modify_log(night.log_id, {"quality" : 5})
+    print ("find_log(int):", sleep.find_log(9200). describe())
+    print ("find_log(str):", [l.log_id for l in sleep.find_log(today)])
+    print ("calc_sleep_debt(7):", sleep.calc_sleep_debt(7), "| (3):", sleep.calc_sleep_debt(3))
+    print ("wind_down(2):", sleep.wind_down(2))
+    print ("wind_down('Breathing'):", sleep.wind_down("Breathing"))
+    print ("screen_free_compliance():", sleep.screen_free_compliance(today))
+    print ("calculate_score():", sleep.calculate_score())
+    sleep.delete_log(9200)
+    sleep.delete_log(night.log_id)
+           
    
     print("\n--- MovementModule ---")
     w = move.add_workout(HighIntensityWorkout(9100, today, "Console HIIT", 20, 2500))   # add_workout(Workout)
@@ -87,7 +101,7 @@ def run_console():
     print("suggest_break('Cardio'):", move.suggest_break("Cardio"))
     print("total_points():", move.total_points(), "| calculate_score():", move.calculate_score())
     move.delete_workout(9100)
-    move.delete_workout(9101))
+    move.delete_workout(9101)
     
     print("\n--- SocialModule ---")
    
