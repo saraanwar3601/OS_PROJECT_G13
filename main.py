@@ -75,9 +75,9 @@ def run_console():
     food.delete_meal(9000)
 
     print("\n--- SleepModule ---")
-    nap = sleep.add_log(NapLog(9200), today, "14.00", "14.40", 4, 0)) # add_log(SleepLog)
-    night = sleep.add_log({"type": "Night sleep", "day": today, "bed_time": "23,00",
-                           "wake_time": "06.30", "quality": 4, "screen_free_min": 45}) # add_log(dict)
+    nap = sleep.add_log(NapLog(9200, today, "14:00", "14:40", 4, 0)) # add_log(SleepLog)
+    night = sleep.add_log({"type": "Night sleep", "day": today, "bed_time": "23:00",
+                           "wake_time": "06:30", "quality": 4, "screen_free_min": 45}) # add_log(dict)
     sleep.modify_log(night.log_id, {"quality" : 5})
     print ("find_log(int):", sleep.find_log(9200). describe())
     print ("find_log(str):", [l.log_id for l in sleep.find_log(today)])
