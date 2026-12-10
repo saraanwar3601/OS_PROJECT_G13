@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class SleepPage  (UI for SleepModule - "Rest & Reset")
- Implemented by: <Member 2 Name> (<Matric 2>)
+ Implemented by: Azizah Hana Binti Abdul Hafiz (102460)
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_log, modify_log, delete_log, find_log(int|str),
                  calc_sleep_debt, wind_down(int|str), set_targets
