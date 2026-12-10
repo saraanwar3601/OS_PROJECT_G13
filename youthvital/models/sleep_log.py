@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Classes SleepLog (abstract), NightSleepLog, NapLog
- Implemented by: <Member 2 Name> (<Matric 2>)  -- Sleep module
+ Implemented by: Azizah Hana Binti Abdul Hafiz (102460)  -- Sleep module
  Class diagram : SleepLog: -log_id -day -bed_time -wake_time
                            -quality (1-5) -screen_free_min: int
                            +hours() +counted_hours() +describe() +to_dict()
