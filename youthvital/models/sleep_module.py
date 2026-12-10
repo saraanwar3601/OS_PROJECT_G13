@@ -1,7 +1,7 @@
 """
 /****************************************************************
  Class SleepModule  ("Rest & Reset" - SRS Module 2)
- Implemented by: <Member 2 Name> (<Matric 2>)
+ Implemented by: Azizah Hana Binti Abdul Hafiz (102460)
  Superclass    : HealthModule (INHERITANCE)
  Class diagram : -logs: SleepLog[]  -target_hours  -target_bed  -buffer_min
                  +calculate_score() +show_menu() +save_to_json() +describe()
