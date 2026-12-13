@@ -11,7 +11,7 @@ MEMBERS = {
     "food": ("Sabrynna Lintau Anak Hendry", "112212"),
     "sleep": ("Azizah Hana Binti Abdul Hafiz", "102460"),
     "movement": ("Nur Nasira Binti Naser", "105685"),
-    "social": ("Nur Sara Aisyah Binti Anwar Hanafi", "<108409>"),
+    "social": ("Nur Sara Aisyah Binti Anwar Hanafi", "108409"),
 }
 
 DATA_FOLDER_NAME = "data"
