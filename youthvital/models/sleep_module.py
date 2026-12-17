@@ -10,7 +10,11 @@
  Composition   : SleepModule 1 <>-- 0..* SleepLog
  Overloaded    : add_log(SleepLog | dict), find_log(int | str), wind_down(int | str)
  Overridden    : calculate_score, show_menu, save_to_json, describe
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+ AI Usage: Used Claude (Anthropic) to review the Sleep class diagram and help with
+add_log / find_log / wind_down overloading (singledispatchmethod), calc_sleep_debt
+and the score formula. Used: the method structure. Changed by me: checked the
+methods against our class diagram and fixed the naming mismatches.
+Tested by me with TC-S01 to TC-S04.
 ****************************************************************/
 """
 import random
