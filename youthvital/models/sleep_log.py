@@ -9,7 +9,10 @@
                  NapLog         counted_hours() = hours x 0.5
  Purpose : SleepModule is COMPOSED of SleepLog objects. Subclasses
            OVERRIDE counted_hours() and describe().
- AI Usage: Generated with Claude (Anthropic); reviewed by the group.
+ AI Usage: Used Claude (Anthropic) for the SleepLog design: abstract class with
+NightSleepLog and NapLog subclasses (counted_hours override). Used: [class structure].
+Changed by me: [what you edited, e.g. validation limits, quality 1-5]. Reviewed and
+tested by me against test cases TC-S01 to TC-S04.
 ****************************************************************/
 """
 from abc import ABC, abstractmethod
