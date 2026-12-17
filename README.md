@@ -30,9 +30,6 @@ No pip packages, no database server.
 
 Anyone can create more accounts with **Create an account** (unlimited).
 
-## Before you submit
-Put your names and matric numbers in **`youthvital/config.py`** - they appear on every module page
-(`HealthModule.developer` / `matric`). Also replace `<Member X Name>` in the file headers and the report.
 
 ## Structure
 ```
