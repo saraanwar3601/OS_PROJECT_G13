@@ -5,6 +5,9 @@
  Superclass    : ModulePage (overrides all abstract hooks)
  Calls         : add_log, modify_log, delete_log, find_log(int|str),
                  calc_sleep_debt, wind_down(int|str), set_targets
+ AI Usage: Used Claude (Anthropic) for the Sleep page layout (log form, table,
+ This week card). Used: the layout. Changed by me: checked the buttons and
+ messages in the running app. Tested by me in the running app. Reviewed by the group.
 ****************************************************************/
 """
 import tkinter as tk
