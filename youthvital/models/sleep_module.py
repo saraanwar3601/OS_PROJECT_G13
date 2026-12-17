@@ -14,7 +14,7 @@
 add_log / find_log / wind_down overloading (singledispatchmethod), calc_sleep_debt
 and the score formula. Used: the method structure. Changed by me: checked the
 methods against our class diagram and fixed the naming mismatches.
-Tested by me with TC-S01 to TC-S04.
+Tested by me with TC-S01 to TC-S04.Reviewed by the group.
 ****************************************************************/
 """
 import random
