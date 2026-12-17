@@ -1,10 +1,10 @@
 """
-config.py - ONE place to put your group members.
+
 Every HealthModule receives its developer name and matric number from here
 (HealthModule #developer and #matric in the class diagram), and the app shows
 them on each module page.
 
->>> Replace the placeholders with your real names and matric numbers. <<<
+
 """
 
 MEMBERS = {
